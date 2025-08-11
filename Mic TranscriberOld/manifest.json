@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Mic Transcriber",
+  "version": "1.2",
+  "description": "Capture microphone audio using AudioWorklet and transcribe via WhisperLive",
+  "permissions": [
+    "storage"
+  ],
+  "web_accessible_resources": [{
+    "resources": ["processor.js"],
+    "matches": ["<all_urls>"]
+  }],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Mic Transcriber"
+  }
+}

@@ -41,6 +41,8 @@ The server supports 3 backends `faster_whisper`, `tensorrt` and `openvino`. If r
 ### Running the Server
 - [Faster Whisper](https://github.com/SYSTRAN/faster-whisper) backend
 ```bash
+export LD_LIBRARY_PATH=`python3 -c 'import os; import nvidia.cublas.lib; import nvidia.cudnn.lib; print(os.path.dirname(nvidia.cublas.lib.__file__) + ":" + os.path.dirname(nvidia.cudnn.lib.__file__))'`
+
 python3 run_server.py --port 9090 \
                       --backend faster_whisper
   

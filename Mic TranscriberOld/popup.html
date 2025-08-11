@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mic Transcriber</title>
+  <style>
+    body { font-family: sans-serif; width: 320px; padding: 10px; }
+    #transcript { margin-top: 10px; white-space: pre-wrap; border: 1px solid #ccc; height: 150px; overflow: auto; padding: 5px; }
+    button { margin-right: 8px; }
+  </style>
+</head>
+<body>
+  <div>
+    <button id="start">Start</button>
+    <button id="stop" disabled>Stop</button>
+  </div>
+  <div id="status" style="margin-top:8px; font-size:0.9em; color:#555;">Idle</div>
+  <div id="transcript">Transcript will appear here...</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
